@@ -1,33 +1,33 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-11-30",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
    "name": "Log Grapple",
    "nexus": 2368,
    "retired": false,
-   "version": "0.5.5"
+   "version": "0.5.6"
   },
   "ash/realistic-densities": {
    "github": "ashenmare/railroader-realistic-densities",
    "name": "Realistic Densities",
    "nexus": 2304,
    "retired": false,
-   "version": "0.1.5"
+   "version": "0.1.6"
   },
   "ash/tag-loads": {
    "github": null,
    "name": "Tag Loads",
    "nexus": 2002,
    "retired": false,
-   "version": "1.1.0"
+   "version": "1.1.4"
   },
   "ash/traffic-recorder": {
    "github": null,
    "name": "Traffic Recorder",
    "nexus": 2045,
    "retired": false,
-   "version": "0.6.1"
+   "version": "1.0.2"
   },
   "ashenmare/all-oiled-up": {
    "github": null,
@@ -48,28 +48,28 @@
    "name": "Aux Fuel Cars and Remote MU",
    "nexus": 475,
    "retired": false,
-   "version": "2.3.0"
+   "version": "2.3.3"
   },
   "ashenmare/beaten-path": {
-   "github": null,
+   "github": "ashenmare/railroader-beaten-path",
    "name": "Beaten Path",
    "nexus": 1923,
    "retired": false,
-   "version": "1.0.14"
+   "version": "1.0.18"
   },
   "ashenmare/build-it-yourself": {
    "github": null,
    "name": "Build It Yourself",
    "nexus": 2327,
    "retired": false,
-   "version": "0.1.3"
+   "version": "1.0.2"
   },
   "ashenmare/car-attendant": {
    "github": "ashenmare/railroader-car-attendant",
    "name": "Car Attendant",
    "nexus": 2052,
    "retired": false,
-   "version": "0.1.5"
+   "version": "0.1.9"
   },
   "ashenmare/casey-jones": {
    "github": "ashenmare/railroader-casey-jones",
@@ -99,7 +99,7 @@
    "name": "Faster Fueling",
    "nexus": 2152,
    "retired": false,
-   "version": "0.2.0"
+   "version": "0.2.4"
   },
   "ashenmare/flat-loads": {
    "github": "ashenmare/railroader-flat-loads",
@@ -120,7 +120,7 @@
    "name": "Highball",
    "nexus": 2105,
    "retired": false,
-   "version": "0.1.6"
+   "version": "0.1.10"
   },
   "ashenmare/industry-car-order": {
    "github": null,
@@ -134,14 +134,14 @@
    "name": "Industry Inspector",
    "nexus": 1905,
    "retired": false,
-   "version": "1.12.0"
+   "version": "1.12.5"
   },
   "ashenmare/interchange-maximizer": {
    "github": null,
    "name": "Interchange Maximizer",
    "nexus": 2044,
    "retired": false,
-   "version": "0.1.7"
+   "version": "0.2.1"
   },
   "ashenmare/keep-my-place": {
    "github": null,
@@ -156,7 +156,7 @@
    "name": "Live Piles",
    "nexus": 2093,
    "retired": false,
-   "version": "0.1.12"
+   "version": "0.1.17"
   },
   "ashenmare/locomotive-gearing": {
    "github": null,
@@ -184,7 +184,7 @@
    "name": "MoW Keep Unloading",
    "nexus": 1964,
    "retired": false,
-   "version": "0.6.5"
+   "version": "0.6.9"
   },
   "ashenmare/mow-producer-priority": {
    "github": "ashenmare/railroader-mow-producer-priority",
@@ -227,14 +227,14 @@
    "name": "Passenger Classes",
    "nexus": 2412,
    "retired": false,
-   "version": "0.3.0"
+   "version": "0.4.3"
   },
   "ashenmare/passenger-speeds": {
    "github": "ashenmare/railroader-passenger-speeds",
    "name": "Passenger Speeds",
    "nexus": 2342,
    "retired": false,
-   "version": "0.1.1"
+   "version": "0.1.5"
   },
   "ashenmare/patient-passengers": {
    "github": null,
@@ -248,14 +248,14 @@
    "name": "Picky Client",
    "nexus": 2032,
    "retired": false,
-   "version": "0.2.4"
+   "version": "0.2.7"
   },
   "ashenmare/quarry-blasting": {
    "github": null,
    "name": "Quarry Blasting",
    "nexus": 2326,
    "retired": false,
-   "version": "0.1.0"
+   "version": "0.1.4"
   },
   "ashenmare/railroad-books": {
    "github": null,
@@ -265,11 +265,11 @@
    "version": "0.8.1"
   },
   "ashenmare/realistic-fuel-use": {
-   "github": null,
+   "github": "ashenmare/railroader-realistic-fuel-use",
    "name": "Realistic Steam and Fuel Use",
    "nexus": 2184,
    "retired": false,
-   "version": "1.2.0"
+   "version": "1.6.6"
   },
   "ashenmare/sidetracked": {
    "github": "ashenmare/railroader-sidetracked",
@@ -283,7 +283,7 @@
    "name": "Station Upgrades",
    "nexus": 1983,
    "retired": false,
-   "version": "0.4.0"
+   "version": "0.4.5"
   },
   "ashenmare/switch-machine": {
    "github": null,
@@ -304,7 +304,7 @@
    "name": "Train Rating",
    "nexus": 1981,
    "retired": false,
-   "version": "1.1.0"
+   "version": "1.1.5"
   },
   "ashenmare/used-equipment": {
    "github": null,
@@ -318,14 +318,14 @@
    "name": "Waybill Rebill",
    "nexus": 2283,
    "retired": false,
-   "version": "0.1.11"
+   "version": "0.1.15"
   },
   "ashenmare/weed-sprayer": {
    "github": null,
    "name": "Weed Sprayer",
    "nexus": 1996,
    "retired": false,
-   "version": "0.2.18"
+   "version": "0.3.3"
   },
   "ashenmare/work-orders": {
    "github": null,
