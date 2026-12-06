@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-06",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -177,7 +177,7 @@
    "name": "MoW Full Costs",
    "nexus": 1963,
    "retired": false,
-   "version": "0.3.11"
+   "version": "0.4.3"
   },
   "ashenmare/mow-keep-unloading": {
    "github": null,
