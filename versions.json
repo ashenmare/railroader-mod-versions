@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-14",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -262,7 +262,7 @@
    "name": "Railroad Books",
    "nexus": 2013,
    "retired": false,
-   "version": "0.8.1"
+   "version": "0.10.3"
   },
   "ashenmare/realistic-fuel-use": {
    "github": "ashenmare/railroader-realistic-fuel-use",
@@ -270,6 +270,13 @@
    "nexus": 2184,
    "retired": false,
    "version": "1.9.1"
+  },
+  "ashenmare/realistic-rail": {
+   "github": null,
+   "name": "Realistic Rail",
+   "nexus": 2575,
+   "retired": false,
+   "version": "0.15.23"
   },
   "ashenmare/sidetracked": {
    "github": "ashenmare/railroader-sidetracked",
@@ -311,7 +318,7 @@
    "name": "Used Equipment",
    "nexus": 1980,
    "retired": false,
-   "version": "0.6.3"
+   "version": "1.0.3"
   },
   "ashenmare/waybill-rebill": {
    "github": null,
@@ -332,7 +339,7 @@
    "name": "MoW Work Orders",
    "nexus": 1929,
    "retired": false,
-   "version": "1.12.4"
+   "version": "1.13.2"
   }
  },
  "schema": 1
