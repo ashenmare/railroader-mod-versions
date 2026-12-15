@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -332,7 +332,7 @@
    "name": "Weed Sprayer",
    "nexus": 1996,
    "retired": false,
-   "version": "0.3.3"
+   "version": "0.4.2"
   },
   "ashenmare/work-orders": {
    "github": null,
