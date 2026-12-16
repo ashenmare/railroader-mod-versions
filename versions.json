@@ -311,7 +311,7 @@
    "name": "Train Rating",
    "nexus": 1981,
    "retired": false,
-   "version": "1.1.11"
+   "version": "1.1.10"
   },
   "ashenmare/used-equipment": {
    "github": null,
@@ -332,7 +332,7 @@
    "name": "Weed Sprayer",
    "nexus": 1996,
    "retired": false,
-   "version": "0.4.2"
+   "version": "0.4.3"
   },
   "ashenmare/work-orders": {
    "github": null,
