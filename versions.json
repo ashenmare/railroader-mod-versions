@@ -332,14 +332,14 @@
    "name": "Weed Sprayer",
    "nexus": 1996,
    "retired": false,
-   "version": "0.4.3"
+   "version": "0.4.2"
   },
   "ashenmare/work-orders": {
    "github": null,
    "name": "MoW Work Orders",
    "nexus": 1929,
    "retired": false,
-   "version": "1.13.2"
+   "version": "1.13.3"
   }
  },
  "schema": 1
