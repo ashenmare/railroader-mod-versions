@@ -20,7 +20,7 @@
    "name": "Tag Loads",
    "nexus": 2002,
    "retired": false,
-   "version": "1.3.3"
+   "version": "1.3.4"
   },
   "ash/traffic-recorder": {
    "github": null,
@@ -255,7 +255,7 @@
    "name": "Quarry Blasting",
    "nexus": 2326,
    "retired": false,
-   "version": "0.2.2"
+   "version": "0.2.1"
   },
   "ashenmare/railroad-books": {
    "github": null,
