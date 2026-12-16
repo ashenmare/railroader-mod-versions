@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-16",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -311,7 +311,7 @@
    "name": "Train Rating",
    "nexus": 1981,
    "retired": false,
-   "version": "1.1.10"
+   "version": "1.1.11"
   },
   "ashenmare/used-equipment": {
    "github": null,
