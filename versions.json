@@ -255,14 +255,14 @@
    "name": "Quarry Blasting",
    "nexus": 2326,
    "retired": false,
-   "version": "0.2.1"
+   "version": "0.2.2"
   },
   "ashenmare/railroad-books": {
    "github": null,
    "name": "Railroad Books",
    "nexus": 2013,
    "retired": false,
-   "version": "0.10.3"
+   "version": "0.10.4"
   },
   "ashenmare/realistic-fuel-use": {
    "github": "ashenmare/railroader-realistic-fuel-use",
@@ -311,7 +311,7 @@
    "name": "Train Rating",
    "nexus": 1981,
    "retired": false,
-   "version": "1.1.10"
+   "version": "1.1.11"
   },
   "ashenmare/used-equipment": {
    "github": null,
@@ -332,14 +332,14 @@
    "name": "Weed Sprayer",
    "nexus": 1996,
    "retired": false,
-   "version": "0.4.2"
+   "version": "0.4.3"
   },
   "ashenmare/work-orders": {
    "github": null,
    "name": "MoW Work Orders",
    "nexus": 1929,
    "retired": false,
-   "version": "1.13.2"
+   "version": "1.13.3"
   }
  },
  "schema": 1
