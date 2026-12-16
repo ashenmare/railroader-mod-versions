@@ -255,7 +255,7 @@
    "name": "Quarry Blasting",
    "nexus": 2326,
    "retired": false,
-   "version": "0.2.1"
+   "version": "0.2.2"
   },
   "ashenmare/railroad-books": {
    "github": null,
@@ -339,7 +339,7 @@
    "name": "MoW Work Orders",
    "nexus": 1929,
    "retired": false,
-   "version": "1.13.3"
+   "version": "1.13.2"
   }
  },
  "schema": 1
