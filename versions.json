@@ -184,7 +184,7 @@
    "name": "MoW Keep Unloading",
    "nexus": 1964,
    "retired": false,
-   "version": "0.6.11"
+   "version": "0.6.9"
   },
   "ashenmare/mow-producer-priority": {
    "github": "ashenmare/railroader-mow-producer-priority",
@@ -241,7 +241,7 @@
    "name": "Patient Passengers",
    "nexus": 1984,
    "retired": false,
-   "version": "0.2.4"
+   "version": "0.2.7"
   },
   "ashenmare/picky-client": {
    "github": null,
