@@ -27,7 +27,7 @@
    "name": "Traffic Recorder",
    "nexus": 2045,
    "retired": false,
-   "version": "1.0.3"
+   "version": "1.0.2"
   },
   "ashenmare/all-oiled-up": {
    "github": null,
@@ -318,7 +318,7 @@
    "name": "Used Equipment",
    "nexus": 1980,
    "retired": false,
-   "version": "1.0.3"
+   "version": "1.0.4"
   },
   "ashenmare/waybill-rebill": {
    "github": null,
