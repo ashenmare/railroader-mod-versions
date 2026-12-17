@@ -163,7 +163,7 @@
    "name": "Locomotive Gearing",
    "nexus": 2251,
    "retired": false,
-   "version": "1.0.0"
+   "version": "1.0.4"
   },
   "ashenmare/lost-and-found": {
    "github": "ashenmare/railroader-lost-and-found",
