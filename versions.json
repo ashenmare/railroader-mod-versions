@@ -48,7 +48,7 @@
    "name": "Aux Fuel Cars and Remote MU",
    "nexus": 475,
    "retired": false,
-   "version": "2.3.5"
+   "version": "2.3.3"
   },
   "ashenmare/beaten-path": {
    "github": "ashenmare/railroader-beaten-path",
@@ -76,7 +76,7 @@
    "name": "Casey Jones",
    "nexus": 2250,
    "retired": false,
-   "version": "0.1.0"
+   "version": "0.1.2"
   },
   "ashenmare/class-logger": {
    "github": null,
