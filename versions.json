@@ -48,7 +48,7 @@
    "name": "Aux Fuel Cars and Remote MU",
    "nexus": 475,
    "retired": false,
-   "version": "2.3.3"
+   "version": "2.3.5"
   },
   "ashenmare/beaten-path": {
    "github": "ashenmare/railroader-beaten-path",
@@ -76,7 +76,7 @@
    "name": "Casey Jones",
    "nexus": 2250,
    "retired": false,
-   "version": "0.1.2"
+   "version": "0.1.0"
   },
   "ashenmare/class-logger": {
    "github": null,
@@ -234,7 +234,7 @@
    "name": "Passenger Speeds",
    "nexus": 2342,
    "retired": false,
-   "version": "0.1.5"
+   "version": "0.1.7"
   },
   "ashenmare/patient-passengers": {
    "github": null,
