@@ -55,7 +55,7 @@
    "name": "Beaten Path",
    "nexus": 1923,
    "retired": false,
-   "version": "1.0.19"
+   "version": "1.0.18"
   },
   "ashenmare/build-it-yourself": {
    "github": null,
@@ -283,7 +283,7 @@
    "name": "Sidetracked",
    "nexus": 2009,
    "retired": false,
-   "version": "0.1.3"
+   "version": "0.1.4"
   },
   "ashenmare/station-upgrades": {
    "github": null,
