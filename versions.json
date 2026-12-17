@@ -48,7 +48,7 @@
    "name": "Aux Fuel Cars and Remote MU",
    "nexus": 475,
    "retired": false,
-   "version": "2.3.3"
+   "version": "2.3.5"
   },
   "ashenmare/beaten-path": {
    "github": "ashenmare/railroader-beaten-path",
@@ -184,7 +184,7 @@
    "name": "MoW Keep Unloading",
    "nexus": 1964,
    "retired": false,
-   "version": "0.6.9"
+   "version": "0.6.11"
   },
   "ashenmare/mow-producer-priority": {
    "github": "ashenmare/railroader-mow-producer-priority",
@@ -198,7 +198,7 @@
    "name": "MoW Pro-Rated Wages",
    "nexus": 1945,
    "retired": false,
-   "version": "1.2.6"
+   "version": "1.2.8"
   },
   "ashenmare/multiscreen": {
    "github": null,
