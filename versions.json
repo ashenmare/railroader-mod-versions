@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -55,7 +55,7 @@
    "name": "Beaten Path",
    "nexus": 1923,
    "retired": false,
-   "version": "1.0.18"
+   "version": "1.0.19"
   },
   "ashenmare/build-it-yourself": {
    "github": null,
@@ -262,7 +262,7 @@
    "name": "Railroad Books",
    "nexus": 2013,
    "retired": false,
-   "version": "0.10.3"
+   "version": "0.10.4"
   },
   "ashenmare/realistic-fuel-use": {
    "github": "ashenmare/railroader-realistic-fuel-use",
