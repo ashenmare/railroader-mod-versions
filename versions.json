@@ -76,7 +76,7 @@
    "name": "Casey Jones",
    "nexus": 2250,
    "retired": false,
-   "version": "0.1.0"
+   "version": "0.1.2"
   },
   "ashenmare/class-logger": {
    "github": null,
