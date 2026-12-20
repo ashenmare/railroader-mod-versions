@@ -234,7 +234,7 @@
    "name": "Passenger Speeds",
    "nexus": 2342,
    "retired": false,
-   "version": "0.1.7"
+   "version": "0.1.10"
   },
   "ashenmare/patient-passengers": {
    "github": null,
