@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -248,7 +248,7 @@
    "name": "Per Diem",
    "nexus": 2712,
    "retired": false,
-   "version": "0.1.7"
+   "version": "0.1.8"
   },
   "ashenmare/picky-client": {
    "github": null,
