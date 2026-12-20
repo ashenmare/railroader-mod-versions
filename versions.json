@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -276,7 +276,7 @@
    "name": "Realistic Steam and Fuel Use",
    "nexus": 2184,
    "retired": false,
-   "version": "1.10.2"
+   "version": "1.10.3"
   },
   "ashenmare/realistic-rail": {
    "github": null,
