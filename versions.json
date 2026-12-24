@@ -248,7 +248,7 @@
    "name": "Per Diem",
    "nexus": 2712,
    "retired": false,
-   "version": "0.1.8"
+   "version": "0.1.13"
   },
   "ashenmare/picky-client": {
    "github": null,
