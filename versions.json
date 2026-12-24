@@ -191,7 +191,7 @@
    "name": "MoW Producer Priority",
    "nexus": 2042,
    "retired": false,
-   "version": "1.1.2"
+   "version": "1.2.1"
   },
   "ashenmare/mow-wages": {
    "github": null,
@@ -227,7 +227,7 @@
    "name": "Passenger Classes",
    "nexus": 2412,
    "retired": false,
-   "version": "0.6.0"
+   "version": "0.6.1"
   },
   "ashenmare/passenger-speeds": {
    "github": "ashenmare/railroader-passenger-speeds",
