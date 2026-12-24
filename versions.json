@@ -156,7 +156,7 @@
    "name": "Live Piles",
    "nexus": 2093,
    "retired": false,
-   "version": "0.3.1"
+   "version": "0.4.3"
   },
   "ashenmare/locomotive-gearing": {
    "github": null,
@@ -283,7 +283,7 @@
    "name": "Realistic Rail",
    "nexus": 2575,
    "retired": false,
-   "version": "0.17.2"
+   "version": "0.18.2"
   },
   "ashenmare/sidetracked": {
    "github": "ashenmare/railroader-sidetracked",
