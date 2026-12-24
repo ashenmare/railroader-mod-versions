@@ -283,7 +283,7 @@
    "name": "Realistic Rail",
    "nexus": 2575,
    "retired": false,
-   "version": "0.16.1"
+   "version": "0.17.2"
   },
   "ashenmare/sidetracked": {
    "github": "ashenmare/railroader-sidetracked",
@@ -346,7 +346,7 @@
    "name": "MoW Work Orders",
    "nexus": 1929,
    "retired": false,
-   "version": "1.15.4"
+   "version": "1.13.3"
   }
  },
  "schema": 1
