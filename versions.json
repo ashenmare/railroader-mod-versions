@@ -156,7 +156,7 @@
    "name": "Live Piles",
    "nexus": 2093,
    "retired": false,
-   "version": "0.4.3"
+   "version": "0.3.1"
   },
   "ashenmare/locomotive-gearing": {
    "github": null,
@@ -276,7 +276,7 @@
    "name": "Realistic Steam and Fuel Use",
    "nexus": 2184,
    "retired": false,
-   "version": "1.11.1"
+   "version": "1.12.2"
   },
   "ashenmare/realistic-rail": {
    "github": null,
