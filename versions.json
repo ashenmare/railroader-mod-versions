@@ -156,7 +156,7 @@
    "name": "Live Piles",
    "nexus": 2093,
    "retired": false,
-   "version": "0.3.1"
+   "version": "0.4.3"
   },
   "ashenmare/locomotive-gearing": {
    "github": null,
