@@ -191,7 +191,7 @@
    "name": "MoW Producer Priority",
    "nexus": 2042,
    "retired": false,
-   "version": "1.2.1"
+   "version": "1.1.2"
   },
   "ashenmare/mow-wages": {
    "github": null,
@@ -276,7 +276,7 @@
    "name": "Realistic Steam and Fuel Use",
    "nexus": 2184,
    "retired": false,
-   "version": "1.10.3"
+   "version": "1.11.1"
   },
   "ashenmare/realistic-rail": {
    "github": null,
