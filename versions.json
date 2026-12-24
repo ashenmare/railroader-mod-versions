@@ -191,7 +191,7 @@
    "name": "MoW Producer Priority",
    "nexus": 2042,
    "retired": false,
-   "version": "1.1.2"
+   "version": "1.2.1"
   },
   "ashenmare/mow-wages": {
    "github": null,
