@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-24",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -346,7 +346,7 @@
    "name": "MoW Work Orders",
    "nexus": 1929,
    "retired": false,
-   "version": "1.13.3"
+   "version": "1.15.4"
   }
  },
  "schema": 1
