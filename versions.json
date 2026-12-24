@@ -20,7 +20,7 @@
    "name": "Tag Loads",
    "nexus": 2002,
    "retired": false,
-   "version": "1.3.4"
+   "version": "1.3.6"
   },
   "ash/traffic-recorder": {
    "github": null,
@@ -248,7 +248,7 @@
    "name": "Per Diem",
    "nexus": 2712,
    "retired": false,
-   "version": "0.1.8"
+   "version": "0.1.13"
   },
   "ashenmare/picky-client": {
    "github": null,
