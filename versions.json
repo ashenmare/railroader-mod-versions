@@ -57,6 +57,13 @@
    "retired": false,
    "version": "1.0.19"
   },
+  "ashenmare/better-roster": {
+   "github": null,
+   "name": "Better Roster",
+   "nexus": 2796,
+   "retired": false,
+   "version": "0.2.2"
+  },
   "ashenmare/build-it-yourself": {
    "github": null,
    "name": "Build It Yourself",
