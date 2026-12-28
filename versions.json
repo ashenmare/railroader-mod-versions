@@ -122,6 +122,13 @@
    "retired": false,
    "version": "0.1.5"
   },
+  "ashenmare/grade-map": {
+   "github": null,
+   "name": "Grade Map",
+   "nexus": 2797,
+   "retired": false,
+   "version": "0.2.4"
+  },
   "ashenmare/highball": {
    "github": null,
    "name": "Highball",
