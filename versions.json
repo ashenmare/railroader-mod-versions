@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -20,7 +20,7 @@
    "name": "Tag Loads",
    "nexus": 2002,
    "retired": false,
-   "version": "1.3.6"
+   "version": "1.3.7"
   },
   "ash/traffic-recorder": {
    "github": null,
@@ -127,7 +127,7 @@
    "name": "Grade Map",
    "nexus": 2797,
    "retired": false,
-   "version": "0.3.3"
+   "version": "0.4.4"
   },
   "ashenmare/highball": {
    "github": null,
