@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -62,7 +62,7 @@
    "name": "Better Roster",
    "nexus": 2796,
    "retired": false,
-   "version": "0.2.2"
+   "version": "0.2.4"
   },
   "ashenmare/build-it-yourself": {
    "github": null,
