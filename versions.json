@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "mods": {
   "ash/log-grapple": {
    "github": "ashenmare/railroader-log-grapple",
@@ -48,7 +48,7 @@
    "name": "Aux Fuel Cars and Remote MU",
    "nexus": 475,
    "retired": false,
-   "version": "2.3.5"
+   "version": "2.4.0"
   },
   "ashenmare/beaten-path": {
    "github": "ashenmare/railroader-beaten-path",
